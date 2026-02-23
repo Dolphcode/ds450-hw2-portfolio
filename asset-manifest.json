@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ds450-hw2-portfolio/static/css/main.0615a4a3.css",
+    "main.js": "/ds450-hw2-portfolio/static/js/main.f74146c8.js",
+    "index.html": "/ds450-hw2-portfolio/index.html",
+    "main.0615a4a3.css.map": "/ds450-hw2-portfolio/static/css/main.0615a4a3.css.map",
+    "main.f74146c8.js.map": "/ds450-hw2-portfolio/static/js/main.f74146c8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0615a4a3.css",
+    "static/js/main.f74146c8.js"
+  ]
+}
