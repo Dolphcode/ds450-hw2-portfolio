@@ -55,6 +55,8 @@
     height: 200px;
     border-radius: 12px 12px 0px 0px;
     background-color: #464646;
+    background-size: cover;
+    background-position: center;
     display: flex;
     align-items: center;
     justify-content: center;

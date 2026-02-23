@@ -51,6 +51,9 @@
     border-radius: 12px;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
     background-color: #464646;
+    background-image: url('https://media.licdn.com/dms/image/v2/D4E03AQESWbtJk2wOuw/profile-displayphoto-shrink_800_800/B4EZVZ_y48G0Ac-/0/1740971650977?e=1773273600&v=beta&t=uqNxmCtRZMpCTKUVHdgMbqB9MbpAOTdZ7no12sh6Too');
+    background-size: cover;
+    background-position: center;
     display: flex;
     align-items: center;
     justify-content: center;
